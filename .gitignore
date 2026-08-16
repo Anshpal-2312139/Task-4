@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Trained Models
+*.pkl
+*.model
+
+# OS generated files
+.DS_Store
+Thumbs.db
